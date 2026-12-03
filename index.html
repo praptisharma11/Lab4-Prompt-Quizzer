@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickQuiz | JavaScript Quiz Game</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="quiz.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">✦</span>
+            QuickQuiz
+        </a>
+
+        <span class="nav-label">WEB DEV I · LAB 04</span>
+    </header>
+
+    <main class="hero">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                <span class="tag-dot"></span>
+                INTERACTIVE PLAYFUL QUIZ 🐬
+            </div>
+
+            <h1>
+                Challenge Your Mind.
+                <span>Test Your Knowledge.</span>
+            </h1>
+
+            <p class="description">
+                Think fast, answer smart and discover how much
+                you know. Are you ready to take the challenge?
+            </p>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">05</span>
+                    <span class="stat-label">QUESTIONS</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">01</span>
+                    <span class="stat-label">CHALLENGE</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-number">∞</span>
+                    <span class="stat-label">POSSIBILITIES</span>
+                </div>
+            </div>
+
+            <div class="start-card">
+                <div>
+                    <h2>Ready to begin?</h2>
+                    <p>Your quiz adventure starts here.</p>
+                </div>
+
+                <button id="startQuiz" class="start-btn">
+                    Start Quiz <span>→</span>
+                </button>
+            </div>
+
+            <p class="instruction">
+                ✦ Each correct answer earns you one point.
+                Answer all five questions to see your final score.
+            </p>
+
+            <div id="result" class="result" aria-live="polite">
+                Your result will appear here after the quiz.
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>QUIZVERSE © 2026 | BUILT WITH HTML, CSS & JAVASCRIPT</p>
+    </footer>
+
+</body>
+</html>
